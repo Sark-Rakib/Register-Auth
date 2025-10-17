@@ -108,7 +108,7 @@ const Login = () => {
 
                   <span
                     onClick={() => setShow(!show)}
-                    className="absolute right-[40px] top-[129px] bg-amber-400 p-1 rounded-full cursor-pointer"
+                    className="absolute right-[50px] top-[129px] bg-amber-400 p-1 rounded cursor-pointer"
                   >
                     {show ? "Hide" : "Show"}
                   </span>
